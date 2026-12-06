@@ -31,7 +31,6 @@ web-dev-semester-3/
 ├── .gitignore
 └── capstone/
     ├── README.md
-    ├── Monetra_Viva_Guide.pdf
     ├── backend/
     │   ├── config/db.js
     │   ├── controllers/
