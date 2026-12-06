@@ -29,6 +29,7 @@ function buildAllowedOrigins() {
 
 export function createApp() {
   const app = express();
+  app.set('trust proxy', 1);
   const allowedOrigins = buildAllowedOrigins();
 
   app.use(helmet({ crossOriginResourcePolicy: false }));
