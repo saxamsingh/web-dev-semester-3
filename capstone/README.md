@@ -3,9 +3,9 @@
 A clean, responsive full-stack MERN (MongoDB, Express.js, React.js, Node.js) web application for tracking income and expenses, setting monthly category budgets, monitoring recurring bills, planning savings goals, and viewing automated financial health reports.
 
 ## Live Links
-- **Frontend (Vercel):** `PENDING_DEPLOY`
-- **Backend API (Render):** `PENDING_DEPLOY`
-- **API Health Check:** `PENDING_DEPLOY/api/health`
+- **Frontend (Vercel):** https://monetra-capstone.vercel.app
+- **Backend API (Render):** https://monetra-api-9wbl.onrender.com
+- **API Health Check:** https://monetra-api-9wbl.onrender.com/api/health
 
 ## Core & Extended Features
 - **Authentication & Role-Based Access Control (RBAC):** Email/password signup, login, and logout backed by `bcryptjs` password hashing and signed JWT bearer tokens, plus role-protected `/admin` console and one-click Demo User / Demo Admin access.
